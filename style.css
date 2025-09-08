@@ -11,10 +11,10 @@ body {
 }
 
 .center img.welcome-img {
-  width: 240px;       /* circle size */
+  width: 240px;
   height: 240px;
-  object-fit: cover;  /* keeps proportions */
-  border-radius: 50%; /* makes it circular */
+  object-fit: cover;
+  border-radius: 50%;
   margin-bottom: 1rem;
   box-shadow: 0 4px 10px rgba(0,0,0,0.15);
 }
@@ -27,4 +27,20 @@ body {
 .center p {
   font-size: 1.2rem;
   color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  background: #4da6ff;
+  color: white;
+  padding: 0.7rem 1.5rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #3385cc;
 }
