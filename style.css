@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #cfe9ff; /* light blue */
+  font-family: "Segoe UI", sans-serif;
+  text-align: center;
+  color: #333;
+}
+
+.center img.welcome-img {
+  width: 240px;       /* circle size */
+  height: 240px;
+  object-fit: cover;  /* keeps proportions */
+  border-radius: 50%; /* makes it circular */
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.center h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.center p {
+  font-size: 1.2rem;
+  color: #555;
+}
